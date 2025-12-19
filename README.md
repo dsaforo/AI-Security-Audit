@@ -8,11 +8,9 @@ This repository contains the source code and technical artifacts for a comprehen
 Malware Detection (Tabular Data): A Random Forest classifier trained on the EMBER 2024 dataset. Tested against adversarial evasion attacks.
 Computer Vision (Image Data): A CNN trained on the MNIST dataset. Tested against supply chain poisoning and hardened with Differential Privacy.
 The goal of this audit was to demonstrate "Gray Box" vulnerability and validate the efficacy of defensive controls like Activation Clustering and DP-SGD.
-📂 Repository Structure
+## 📂 Repository Structure
 
-Plaintext
-
-
+```text
 ├── Phase_1_Malware_Evasion/
 │   ├── 01_Baseline_RandomForest.ipynb   # Training the target model (92.5% acc)
 │   └── 02_RedTeam_PGD_Attack.ipynb      # Surrogate PGD Attack (Degraded acc to 77%)
